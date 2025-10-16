@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Finance Tracker</title>
+  <link rel="stylesheet" href="styles/styl.css">
+</head>
+<body>
+  <header>
+    <h1>Student Finance Tracker</h1>
+    <nav>
+      <button data-target="dashboard" class="nav-btn">Dashboard</button>
+      <button data-target="records" class="nav-btn">Records</button>
+      <button data-target="settings" class="nav-btn">Settings</button>
+      <button data-target="import" class="nav-btn">Import JSON</button>
+      <button data-target="export" class="nav-btn">Export JSON</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- DASHBOARD -->
+    <section id="dashboard" class="section active">
+      <h2>Dashboard</h2>
+      <p>Welcome to your finance tracker dashboard!</p>
+      <p id="statsDisplay">Total Records: 0 | Total Spent: $0</p>
+    </section>
+
+    <!-- RECORDS -->
+    <section id="records" class="section">
+      <h2>Records</h2>
+      <button id="addRecordBtn">Add Record</button>
+
+      <form id="recordForm" class="hidden">
+        <label>
+          Description:
+          <input type="text" id="recordDescription" required>
+        </label>
+        <label>
+          Amount:
+          <input type="number" id="recordAmount" required>
+        </label>
+        <label>
+          Category:
+          <input type="text" id="recordCategory" required>
+        </label>
+        <label>
+          Date:
+          <input type="date" id="recordDate" required>
+        </label>
+        <button type="submit">Save Record</button>
+        <button type="button" id="cancelRecordBtn">Cancel</button>
+      </form>
+
+      <table id="recordsTable">
+        <thead>
+          <tr><th>Description</th><th>Amount</th><th>Category</th><th>Date</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <!-- SETTINGS -->
+    <section id="settings" class="section">
+      <h2>Settings</h2>
+      <button id="themeToggleBtn">Toggle Theme</button>
+      <button id="weirdBtn">Do Something Weird</button>
+    </section>
+
+    <!-- IMPORT -->
+    <section id="import" class="section">
+      <h2>Import JSON Data</h2>
+      <input type="file" id="importFile" accept=".json">
+      <button id="importSubmit">Import</button>
+    </section>
+
+    <!-- EXPORT -->
+    <section id="export" class="section">
+      <h2>Export JSON Data</h2>
+      <button id="exportSubmit">Export</button>
+    </section>
+    
+    <!-- ABOUT -->
+    <button data-target="about" class="nav-btn">About</button>
+    <section id="about" class="section">
+      <h2>About This Website</h2>
+      <p>
+        The <strong>Student Finance Tracker</strong> helps students manage and analyze their personal finances by recording income and expenses, visualizing total spending, and allowing data export or import in JSON format for future use.
+      </p>
+      <h3>Contact Information</h3>
+      <p>Created by <strong>Nkubito Jesse</strong></p>
+      <p>Email: <a href="mailto:jessenkubito@gmail.com">jessenkubito@gmail.com</a></p>
+      <p>Phone: +250 798 973 893</p>
+      <p>GitHub: <a href="https://github.com/JesseN661" target="_blank">JesseN661</a></p>
+    </section> 
+  </main>
+
+  <footer>
+    <p>Made by Nkubito Jesse, 2025</p>
+  </footer>
+
+  <script src="scripts/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,338 @@
+/* Reset and Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  transition: background 0.3s ease;
+}
+
+/* Light Theme */
+.light-theme {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+/* Dark Theme */
+.dark-theme {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+}
+
+.dark-theme header,
+.dark-theme main,
+.dark-theme footer {
+  background: rgba(255, 255, 255, 0.05);
+  color: #e0e0e0;
+}
+
+/* Header */
+header {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 1.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+}
+
+header h1 {
+  color: #667eea;
+  text-align: center;
+  margin-bottom: 1rem;
+  font-size: 2rem;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.nav-btn {
+  padding: 0.75rem 1.5rem;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.nav-btn:hover {
+  background: #5568d3;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Main Content */
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 12px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+  min-height: 500px;
+}
+
+.section {
+  display: none;
+}
+
+.section.active {
+  display: block;
+  animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+h2 {
+  color: #667eea;
+  margin-bottom: 1.5rem;
+  font-size: 1.8rem;
+}
+
+/* Dashboard */
+#statsDisplay {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #764ba2;
+  padding: 1rem;
+  background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+  border-radius: 8px;
+  margin-top: 1rem;
+}
+
+/* Records Section */
+#addRecordBtn {
+  padding: 0.75rem 1.5rem;
+  background: #52c41a;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+  transition: all 0.3s ease;
+}
+
+#addRecordBtn:hover {
+  background: #3da314;
+  transform: scale(1.05);
+}
+
+/* Forms */
+#recordForm {
+  background: #f9f9f9;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.hidden {
+  display: none !important;
+}
+
+#recordForm label {
+  display: block;
+  margin-bottom: 1rem;
+  font-weight: bold;
+  color: #333;
+}
+
+#recordForm input {
+  width: 100%;
+  padding: 0.75rem;
+  margin-top: 0.25rem;
+  border: 2px solid #ddd;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+#recordForm input:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+#recordForm button {
+  padding: 0.75rem 1.5rem;
+  margin-right: 0.5rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+#recordForm button[type="submit"] {
+  background: #667eea;
+  color: white;
+}
+
+#recordForm button[type="submit"]:hover {
+  background: #5568d3;
+}
+
+#cancelRecordBtn {
+  background: #ff4d4f;
+  color: white;
+}
+
+#cancelRecordBtn:hover {
+  background: #e03e40;
+}
+
+/* Tables */
+#recordsTable {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+#recordsTable thead {
+  background: #667eea;
+  color: white;
+}
+
+#recordsTable th,
+#recordsTable td {
+  padding: 1rem;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+#recordsTable tbody tr:hover {
+  background: #f5f5f5;
+}
+
+/* Settings Section */
+#themeToggleBtn,
+#weirdBtn {
+  padding: 0.75rem 1.5rem;
+  margin-right: 1rem;
+  margin-bottom: 1rem;
+  background: #722ed1;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+#themeToggleBtn:hover,
+#weirdBtn:hover {
+  background: #5a1fb1;
+  transform: scale(1.05);
+}
+
+/* Import/Export Sections */
+#importFile {
+  padding: 0.5rem;
+  margin-bottom: 1rem;
+  display: block;
+}
+
+#importSubmit,
+#exportSubmit {
+  padding: 0.75rem 1.5rem;
+  background: #1890ff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+#importSubmit:hover,
+#exportSubmit:hover {
+  background: #0a7acc;
+  transform: scale(1.05);
+}
+
+/* About Section */
+#about h3 {
+  color: #764ba2;
+  margin-top: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+#about a {
+  color: #667eea;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+#about a:hover {
+  color: #5568d3;
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.95);
+  margin-top: 2rem;
+  color: #666;
+}
+
+/* Animations for weird button */
+@keyframes rainbow {
+  0% { filter: hue-rotate(0deg); }
+  100% { filter: hue-rotate(360deg); }
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  25% { transform: translateY(-50px); }
+  50% { transform: translateY(0); }
+  75% { transform: translateY(-25px); }
+}
+
+@keyframes pulse {
+  0%, 100% { transform: translate(-50%, -50%) scale(1); }
+  50% { transform: translate(-50%, -50%) scale(1.1); }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+  }
+  
+  .nav-btn {
+    width: 100%;
+  }
+  
+  main {
+    padding: 1rem;
+  }
+  
+  #recordsTable {
+    font-size: 0.9rem;
+  }
+  
+  #recordsTable th,
+  #recordsTable td {
+    padding: 0.5rem;
+  }
+}
